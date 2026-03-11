@@ -31,7 +31,7 @@ const teamMembers: TeamMember[] = [
     countryCode: "US",
     experience: "18+ yrs experience",
     image:
-      "https://images.pexels.com/photos/30468651/pexels-photo-30468651.jpeg",
+      "/public/team/sarah-mitchell.jpg",
     social: {
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
@@ -47,7 +47,7 @@ const teamMembers: TeamMember[] = [
     countryCode: "SG",
     experience: "15+ yrs experience",
     image:
-      "https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg",
+      "/public/team/michael-chen.jpg",
     social: {
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
@@ -63,7 +63,7 @@ const teamMembers: TeamMember[] = [
     countryCode: "ES",
     experience: "12+ yrs experience",
     image:
-      "https://images.pexels.com/photos/10041243/pexels-photo-10041243.jpeg",
+      "/public/team/emma-rodriguez.jpg",
     social: {
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
@@ -79,11 +79,11 @@ const teamMembers: TeamMember[] = [
     countryCode: "IN",
     experience: "14+ yrs experience",
     image:
-      "https://images.pexels.com/photos/4687537/pexels-photo-4687537.jpeg",
+      "/public/team/indra-mittal.jpg",
     social: {
       linkedin: "https://linkedin.com",
       twitter: "https://twitter.com",
-      email: "mailto:Indra@company.com",
+      email: "mailto:indra@company.com",
     },
   },
 ];

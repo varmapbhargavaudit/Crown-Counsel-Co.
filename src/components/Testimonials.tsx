@@ -25,7 +25,7 @@ const testimonials: Testimonial[] = [
     role: "Chief Investment Officer",
     company: "TechVentures Capital",
     country: "United States",
-    flag: "/flags/usa.png",
+    flag: "/public/flags/usa.png",
     highlight: "18% Annual Returns",
     content:
       "Our allocation into their real estate private equity funds delivered consistent performance while giving us institutional-grade property exposure.",
@@ -39,7 +39,7 @@ const testimonials: Testimonial[] = [
     role: "Managing Partner",
     company: "Chang Family Office",
     country: "Singapore",
-    flag: "/flags/singapore.png",
+    flag: "/public/flags/singapore.png",
     highlight: "12% Gold Fund Yield",
     content:
       "Their precious metals strategy became a key hedge for our portfolio during inflation cycles while maintaining strong yield stability.",
@@ -53,7 +53,7 @@ const testimonials: Testimonial[] = [
     role: "CEO",
     company: "Global Innovations",
     country: "Spain",
-    flag: "/flags/eunations.png",
+    flag: "/public/flags/eunations.png",
     highlight: "$25K → Diversified Portfolio",
     content:
       "Tokenized assets allowed us to diversify into real estate and private equity without locking up large capital commitments.",

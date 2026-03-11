@@ -92,10 +92,11 @@ const HeroSection = () => {
         >
           <video
             autoPlay
-            loop
             muted
+            loop
             playsInline
             className="absolute inset-0 h-full w-full object-cover"
+            preload="metadata"
           >
             <source src="https://www.pexels.com/download/video/3752537/" type="video/mp4" />
           </video>

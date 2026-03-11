@@ -15,7 +15,7 @@ const carouselSlides = [
     description:
       "Specializing in real estate private equity, precious metals, and fractional ownership perpetual funds for wealth preservation and growth.",
     videoUrl:
-      "/who-we-are/young-couple-using-digital-tablet-with-their-insurance-agent-consultations-office.jpg",
+      "/public/who-we-are/young-couple-using-digital-tablet-with-their-insurance-agent-consultations-office.jpg",
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const carouselSlides = [
     description:
       "Break down barriers to premium investments. Start with $10,000 and access institutional-grade alternative assets.",
     videoUrl:
-      "/who-we-are/group-three-modern-architects.jpg",
+      "/public/who-we-are/group-three-modern-architects.jpg",
   },
   {
     id: 3,
@@ -33,50 +33,50 @@ const carouselSlides = [
     description:
       "Building lasting value through diversified alternative portfolios with 15%+ target returns and inflation protection.",
     videoUrl:
-      "/who-we-are/businesspeople-working-as-team-with-laptop.jpg",
+      "/public/who-we-are/businesspeople-working-as-team-with-laptop.jpg",
   },
 ];
 
 const countryFlags = [
-  { id: "1", name: "United States", logo: "/flags/usa.png" },
-  { id: "2", name: "United Kingdom", logo: "/flags/uk.png" },
-  { id: "3", name: "European Union", logo: "/flags/eunations.png" },
-  { id: "4", name: "Switzerland", logo: "/flags/swiss.jpg" },
-  { id: "5", name: "UAE", logo: "/flags/uae.png" },
-  { id: "6", name: "India", logo: "/flags/india.png" },
-  { id: "7", name: "Singapore", logo: "/flags/singapore.png" },
+  { id: "1", name: "United States", logo: "/public/flags/usa.png" },
+  { id: "2", name: "United Kingdom", logo: "/public/flags/uk.png" },
+  { id: "3", name: "European Union", logo: "/public/flags/eunations.png" },
+  { id: "4", name: "Switzerland", logo: "/public/flags/swiss.jpg" },
+  { id: "5", name: "UAE", logo: "/public/flags/uae.png" },
+  { id: "6", name: "India", logo: "/public/flags/india.png" },
+  { id: "7", name: "Singapore", logo: "/public/flags/singapore.png" },
 ];
 
 const partnerLogos = [
   {
     id: "1",
     name: "Berkeley Group",
-    logo: "/logos/berkeley.png",
+    logo: "/public/logos/berkeley.png",
   },
   {
     id: "2",
     name: "Ellington Properties",
-    logo: "/logos/ellington.png",
+    logo: "/public/logos/ellington.png",
   },
   {
     id: "3",
     name: "Sobha Realty",
-    logo: "/logos/sobhar.webp",
+    logo: "/public/logos/sobhar.webp",
   },
   {
     id: "4",
     name: "DIFC",
-    logo: "/logos/difc.png",
+    logo: "/public/logos/difc.png",
   },
   {
     id: "5",
     name: "ADGM",
-    logo: "/logos/hadlowedwards.png",
+    logo: "/public/logos/hadlowedwards.png",
   },
   {
     id: "6",
     name: "brookfield",
-    logo: "/logos/brookfielda.png",
+    logo: "/public/logos/brookfielda.png",
   },
 ];
 
