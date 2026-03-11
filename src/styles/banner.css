@@ -1,0 +1,154 @@
+/* Premium Gold Banner Styles */
+.gold-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 50%, #fef3c7 100%);
+  background-size: 200% 200%;
+  animation: goldShimmer 8s ease-in-out infinite;
+}
+
+.gold-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: goldSweep 3s ease-in-out infinite;
+}
+
+.gold-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(254, 243, 199, 0.4);
+  backdrop-filter: blur(1px);
+}
+
+/* Light Gray Banner Styles for Flags */
+.gray-banner {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 50%, #e5e7eb 100%);
+  background-size: 200% 200%;
+  animation: grayShimmer 8s ease-in-out infinite;
+}
+
+.gray-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: graySweep 3s ease-in-out infinite;
+}
+
+.gray-banner::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(229, 231, 235, 0.3);
+  backdrop-filter: blur(1px);
+}
+
+@keyframes goldShimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes goldSweep {
+  0% {
+    left: -100%;
+  }
+  50%, 100% {
+    left: 100%;
+  }
+}
+
+@keyframes grayShimmer {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes graySweep {
+  0% {
+    left: -100%;
+  }
+  50%, 100% {
+    left: 100%;
+  }
+}
+
+/* Logo container styles */
+.gold-banner .logo-container,
+.gray-banner .logo-container {
+  position: relative;
+  z-index: 10;
+  padding: 1.5rem 0;
+}
+
+/* Premium shadow effect */
+.gold-banner-shadow {
+  box-shadow: 
+    0 10px 40px rgba(254, 243, 199, 0.2),
+    0 4px 20px rgba(253, 230, 138, 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.gray-banner-shadow {
+  box-shadow: 
+    0 10px 40px rgba(249, 250, 251, 0.3),
+    0 4px 20px rgba(243, 244, 246, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* Hover effects */
+.gold-banner:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 20px 60px rgba(254, 243, 199, 0.3),
+    0 8px 30px rgba(253, 230, 138, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.gray-banner:hover {
+  transform: translateY(-2px);
+  box-shadow: 
+    0 20px 60px rgba(249, 250, 251, 0.4),
+    0 8px 30px rgba(243, 244, 246, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+/* Logo enhancement */
+.gold-banner img {
+  filter: drop-shadow(0 2px 8px rgba(217, 119, 6, 0.2));
+  transition: all 0.3s ease;
+}
+
+.gold-banner img:hover {
+  filter: drop-shadow(0 4px 12px rgba(217, 119, 6, 0.3));
+  transform: scale(1.05);
+}
+
+.gray-banner img {
+  filter: drop-shadow(0 2px 8px rgba(107, 114, 128, 0.2));
+  transition: all 0.3s ease;
+}
+
+.gray-banner img:hover {
+  filter: drop-shadow(0 4px 12px rgba(107, 114, 128, 0.3));
+  transform: scale(1.05);
+}
